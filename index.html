@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ScopeFreeze Lab</title>
+    <meta
+      name="description"
+      content="ScopeFreeze Lab turns runaway project asks into a frozen delivery scope, a defer list, a delay-risk note, and a forwardable client message."
+    />
+    <meta property="og:title" content="ScopeFreeze Lab" />
+    <meta
+      property="og:description"
+      content="Freeze a messy project scope into one cleaner lane before delivery drifts."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="orb orb-a"></div>
+    <div class="orb orb-b"></div>
+    <main class="page">
+      <section class="hero panel">
+        <div class="hero-copy">
+          <p class="eyebrow">Scope control for freelancers and lean teams</p>
+          <h1>ScopeFreeze Lab</h1>
+          <p class="hero-text">
+            Turn a drifting project into a frozen delivery scope, a defer queue,
+            a risk summary, and a client-safe note that explains what ships now
+            and what must wait.
+          </p>
+        </div>
+        <div class="hero-side">
+          <p class="mini-label">Useful for</p>
+          <ul>
+            <li>scope creep before launch</li>
+            <li>retainers overloaded with add-on asks</li>
+            <li>small delivery teams protecting deadlines</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="workspace">
+        <section class="panel input-panel">
+          <div class="section-head">
+            <h2>Input</h2>
+            <p>Describe the project, the current asks, and what absolutely has to ship.</p>
+          </div>
+
+          <form id="freezeForm">
+            <label>
+              Project or account
+              <input
+                id="project"
+                name="project"
+                type="text"
+                placeholder="Launch sprint retainer"
+              />
+            </label>
+
+            <label>
+              Delivery goal
+              <input
+                id="goal"
+                name="goal"
+                type="text"
+                placeholder="Ship the launch-ready assets by Friday"
+              />
+            </label>
+
+            <label>
+              Current asks
+              <textarea
+                id="asks"
+                name="asks"
+                rows="6"
+                placeholder="Finalize landing page hero&#10;Approve ad copy&#10;Resize social image set&#10;Clean dashboard naming&#10;Polish internal SOP notes"
+              ></textarea>
+            </label>
+
+            <label>
+              Must-ship priority
+              <input
+                id="mustShip"
+                name="mustShip"
+                type="text"
+                placeholder="Anything directly tied to launch traffic"
+              />
+            </label>
+
+            <label>
+              Main deadline or constraint
+              <input
+                id="constraint"
+                name="constraint"
+                type="text"
+                placeholder="Only one review window remains before launch"
+              />
+            </label>
+
+            <label>
+              Risk if scope keeps drifting
+              <input
+                id="risk"
+                name="risk"
+                type="text"
+                placeholder="Launch slips and quality gets diluted across too many tasks"
+              />
+            </label>
+
+            <div class="actions">
+              <button type="submit">Build Frozen Scope</button>
+              <button type="button" id="sampleBtn" class="ghost">Load Sample</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="panel output-panel">
+          <div class="section-head">
+            <h2>Output</h2>
+            <p>Copy these blocks into email, Slack, Notion, or a project memo.</p>
+          </div>
+
+          <div class="cards">
+            <article class="card">
+              <div class="card-head">
+                <h3>Frozen Scope</h3>
+                <button data-copy="scope">Copy</button>
+              </div>
+              <pre id="scope"></pre>
+            </article>
+
+            <article class="card">
+              <div class="card-head">
+                <h3>Deferred Work</h3>
+                <button data-copy="defer">Copy</button>
+              </div>
+              <pre id="defer"></pre>
+            </article>
+
+            <article class="card">
+              <div class="card-head">
+                <h3>Risk Note</h3>
+                <button data-copy="riskNote">Copy</button>
+              </div>
+              <pre id="riskNote"></pre>
+            </article>
+
+            <article class="card">
+              <div class="card-head">
+                <h3>Client Message</h3>
+                <button data-copy="message">Copy</button>
+              </div>
+              <pre id="message"></pre>
+            </article>
+          </div>
+        </section>
+      </section>
+
+      <footer class="panel footer">
+        <div>
+          <p class="mini-label">Crypto payout wallet</p>
+          <code id="walletAddress">0xB3e9568A9cbB624403743340358c85CCce130893</code>
+        </div>
+        <button id="copyWallet" class="ghost">Copy Wallet</button>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
